@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="Learn Lean logo">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#6D5FF0"/><stop offset="1" stop-color="#4A3DD0"/></linearGradient></defs>
+<rect x="16" y="16" width="480" height="480" rx="110" fill="url(#g)"/>
+<rect x="110" y="150" width="292" height="40" rx="20" fill="#FFFFFF" opacity="0.35"/>
+<rect x="110" y="236" width="292" height="40" rx="20" fill="#FFFFFF" opacity="0.35"/>
+<rect x="110" y="322" width="292" height="40" rx="20" fill="#FFFFFF" opacity="0.35"/>
+<path d="M290 80 L170 280 L250 280 L210 432 L350 212 L268 212 Z" fill="#F59E0B" stroke="#14151A" stroke-width="10" stroke-linejoin="round"/>
+</svg>

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 420" width="1280" height="420" role="img" aria-label="Learn Lean banner: Learn anything. Skip the filler.">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#14151A"/><stop offset="1" stop-color="#1E1B3A"/></linearGradient>
+<pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#FFFFFF" stroke-opacity="0.05"/></pattern>
+<radialGradient id="g1"><stop offset="0" stop-color="#5B4EE4" stop-opacity="0.55"/><stop offset="1" stop-color="#5B4EE4" stop-opacity="0"/></radialGradient>
+<radialGradient id="g2"><stop offset="0" stop-color="#F59E0B" stop-opacity="0.35"/><stop offset="1" stop-color="#F59E0B" stop-opacity="0"/></radialGradient>
+<linearGradient id="t" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#6D5FF0"/><stop offset="1" stop-color="#4A3DD0"/></linearGradient>
+</defs>
+<rect width="1280" height="420" fill="url(#bg)"/><rect width="1280" height="420" fill="url(#grid)"/>
+<circle cx="220" cy="120" r="260" fill="url(#g1)"/><circle cx="1100" cy="360" r="240" fill="url(#g2)"/>
+<g transform="translate(80,92) scale(0.28)">
+<rect x="16" y="16" width="480" height="480" rx="110" fill="url(#t)"/>
+<rect x="110" y="150" width="292" height="40" rx="20" fill="#FFF" opacity="0.35"/><rect x="110" y="236" width="292" height="40" rx="20" fill="#FFF" opacity="0.35"/><rect x="110" y="322" width="292" height="40" rx="20" fill="#FFF" opacity="0.35"/>
+<path d="M290 80 L170 280 L250 280 L210 432 L350 212 L268 212 Z" fill="#F59E0B" stroke="#14151A" stroke-width="10" stroke-linejoin="round"/>
+</g>
+<text x="250" y="160" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="68" font-weight="800" fill="#FFFFFF">Learn<tspan fill="#F59E0B">Lean</tspan></text>
+<text x="252" y="205" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="28" font-weight="600" fill="#C7C2FF">Learn anything. Skip the filler.</text>
+<text x="82" y="262" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="19" fill="#A1A1AA">An agent skill that teaches any topic: orientation, essentials, cheat card, practice, depth on demand.</text>
+<g font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="16" font-weight="700">
+<rect x="80" y="300" width="138" height="38" rx="19" fill="#14B8A6"/><text x="149" y="324" text-anchor="middle" fill="#14151A">Orientation</text>
+<rect x="230" y="300" width="138" height="38" rx="19" fill="#FF6B5B"/><text x="299" y="324" text-anchor="middle" fill="#14151A">Foundation</text>
+<rect x="380" y="300" width="160" height="38" rx="19" fill="#22D3EE"/><text x="460" y="324" text-anchor="middle" fill="#14151A">Variant bridge</text>
+<rect x="552" y="300" width="130" height="38" rx="19" fill="#A3E635"/><text x="617" y="324" text-anchor="middle" fill="#14151A">Cheat card</text>
+<rect x="694" y="300" width="112" height="38" rx="19" fill="#F472B6"/><text x="750" y="324" text-anchor="middle" fill="#14151A">Practice</text>
+<rect x="818" y="300" width="132" height="38" rx="19" fill="#F59E0B"/><text x="884" y="324" text-anchor="middle" fill="#14151A">Checkpoint</text>
+</g>
+<g transform="translate(990,70)">
+<rect width="230" height="170" rx="16" fill="#1F2030" stroke="#5B4EE4" stroke-opacity="0.6"/>
+<text x="18" y="34" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#F59E0B">cheat card</text>
+<g xml:space="preserve" font-family="Menlo, Consolas, monospace" font-size="14" fill="#E4E4E7">
+<text x="18" y="64">pwd   where am I</text><text x="18" y="88">ls    what's here</text><text x="18" y="112">cd    move around</text><text x="18" y="136">mkdir new folder</text></g>
+</g>
+</svg>
